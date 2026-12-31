@@ -41,3 +41,6 @@ Public website of the Indian Association of Energy Management Professionals (fou
 
 ## Adding a blog article
 Copy an existing `blog-*.html`, replace the title and text, and add a `post-card` link in `blog.html`.
+
+## Sitemap
+`sitemap.xml` lists the pages for https://iaemp.in. Add new pages to it.

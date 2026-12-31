@@ -127,6 +127,47 @@
         .member-contact a:hover {
             color: white;
         }
+        /* Phones: let cards shrink to the screen and long emails wrap */
+        @media (max-width: 1100px) {
+            .president-card {
+                grid-template-columns: minmax(0, 1fr);
+            }
+            .member-contact {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem 2rem;
+            }
+            .member-contact a {
+                min-width: 0;
+                overflow-wrap: anywhere;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .council-section {
+                padding: 130px 5% 60px;
+            }
+            .president-card {
+                padding: 2rem 1.25rem;
+                gap: 2rem;
+                margin-top: 32px;
+                border-radius: 24px;
+            }
+            .president-info h2 {
+                font-size: 1.7rem;
+                line-height: 1.25;
+                overflow-wrap: anywhere;
+            }
+            .president-title {
+                font-size: 0.95rem;
+                margin-bottom: 1rem;
+            }
+            .president-bio {
+                font-size: 1rem;
+                text-align: left;
+                overflow-wrap: anywhere;
+            }
+        }
     </style>
 </head>
 
