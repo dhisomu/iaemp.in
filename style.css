@@ -637,6 +637,17 @@ blockquote cite {
   background: #fff;
 }
 
+/* Newspaper cuttings: show each page whole */
+.cuttings {
+  align-items: start;
+}
+
+.gallery.cuttings img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #fff;
+}
+
 /* Blog */
 .post-grid {
   display: grid;
