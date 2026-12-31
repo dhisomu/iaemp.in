@@ -92,5 +92,22 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // --- Videos: load the YouTube player only when a thumbnail is clicked ---
+    document.querySelectorAll('.video-thumb').forEach(thumb => {
+        thumb.addEventListener('click', e => {
+            e.preventDefault();
+            const frame = document.createElement('iframe');
+            frame.src = 'https://www.youtube-nocookie.com/embed/' + thumb.dataset.video + '?autoplay=1';
+            frame.title = thumb.closest('.video-card').querySelector('h3').textContent;
+            frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+            frame.allowFullscreen = true;
+            frame.referrerPolicy = 'strict-origin-when-cross-origin';
+            const box = document.createElement('div');
+            box.className = 'video-thumb';
+            box.appendChild(frame);
+            thumb.replaceWith(box);
+        });
+    });
+
     console.log("IAEMP Dark Mode Engine Initialized.");
 });
