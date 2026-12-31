@@ -1,20 +1,4 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const header = document.querySelector('header');
-
-    // --- Header Scroll Logic ---
-    const isHomePage = window.location.pathname.endsWith('index.html') || window.location.pathname.endsWith('/');
-    
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 40 || !isHomePage) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
-    });
-    
-    // Set initial state
-    if (window.scrollY > 40 || !isHomePage) header.classList.add('scrolled');
-
     // --- Modern Interaction: Reveal on Scroll ---
     const revealOptions = {
         threshold: 0.1,

@@ -41,19 +41,15 @@ header {
   position: fixed;
   top: 0;
   width: 100%;
-  padding: 1rem 8%;
+  padding: 0.8rem 8%;
+  background: var(--header-bg);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--glass);
   display: flex;
   justify-content: space-between;
   align-items: center;
   z-index: 1000;
   transition: var(--transition);
-}
-
-header.scrolled {
-  background: var(--header-bg);
-  backdrop-filter: blur(20px);
-  padding: 0.8rem 8%;
-  border-bottom: 1px solid var(--glass);
 }
 
 .logo {
@@ -842,7 +838,7 @@ footer {
 
 @media (max-width: 1200px) {
   header {
-    padding: 1rem 5%;
+    padding: 0.8rem 5%;
   }
 
   .hero h1 {
@@ -860,7 +856,7 @@ footer {
   }
 
   header {
-    padding: 1rem 5%;
+    padding: 0.8rem 5%;
   }
 
   nav {
@@ -1031,8 +1027,7 @@ footer {
 }
 
 @media (min-width: 1201px) {
-  header,
-  header.scrolled {
+  header {
     padding-left: 2%;
     padding-right: 2%;
     gap: 1rem;
