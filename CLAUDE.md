@@ -1,0 +1,32 @@
+# IAEMP website
+
+Public website of the Indian Association of Energy Management Professionals (founded 2006, Hyderabad).
+
+## Stack and hosting
+- Static HTML, CSS and vanilla JavaScript. No build step, package manager or tests.
+- GitHub Pages serves `main`. A push to `main` changes the public site, so every committed file is public.
+- Fonts (Outfit) and Font Awesome 6.4.0 load from CDNs.
+
+## Files
+| File | Purpose |
+|---|---|
+| `index.html` | Home: hero, ecosystem cards, Urja Watch publication, membership tiers |
+| `central-council.html` | 2026 Central Council profiles (page-specific CSS inline) |
+| `individual-membership.html` | Life membership, fee INR 6,000 |
+| `organization-membership.html` | Organisation membership, fee INR 11,000 |
+| `student-membership.html` | Student membership, fee INR 500 |
+| `contact.html` | Office addresses and contact form |
+| `style.css` | Shared theme (CSS variables in `:root`), breakpoints at 1200, 992, 768 and 480px |
+| `script.js` | Header scroll state, reveal-on-scroll, smooth anchors, mobile menu |
+| `assets/2026CentralCouncil/` | Council photos |
+| `assets/` | Source documents (invitations, guidelines, office bearer files) |
+
+## Conventions and gotchas
+- Header, nav and footer are copied into all six HTML pages. Change all six together.
+- Much styling is inline `style` attributes, which override `style.css`.
+- Photo filenames contain spaces, some doubled or trailing. Copy them exactly: hosting is case and space sensitive.
+- The membership and contact forms are front-end only. They have no submission backend.
+- Add-record and payment-mode scripts are inline at the bottom of each membership page.
+
+## Preview locally
+`python -m http.server 8000` from the repo root, then open http://localhost:8000.
