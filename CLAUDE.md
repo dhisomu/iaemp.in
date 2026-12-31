@@ -4,7 +4,8 @@ Public website of the Indian Association of Energy Management Professionals (fou
 
 ## Stack and hosting
 - Static HTML, CSS and vanilla JavaScript. No build step, package manager or tests.
-- GitHub Pages serves `main`. A push to `main` changes the public site, so every committed file is public.
+- GitHub Pages serves `main` at https://dhisomu.github.io/iaemp.in/. Every committed file is public.
+- https://iaemp.in runs on a separate LiteSpeed server. Pushing does not update it; files must be uploaded there.
 - Fonts (Outfit) and Font Awesome 6.4.0 load from CDNs.
 
 ## Files
