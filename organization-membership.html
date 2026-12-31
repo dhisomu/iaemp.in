@@ -111,16 +111,16 @@
             </div>
 
             <div class="contact-form-card" style="max-width: 1000px; margin: 0 auto;">
-                <form class="contact-form">
+                <form method="post" data-form="organisation" class="contact-form">
                     <div class="input-group">
                         <label>Organization Name</label>
-                        <input type="text" placeholder="Full Legal Name of the Entity" required>
+                        <input name="orgName" type="text" placeholder="Full Legal Name of the Entity" required>
                     </div>
 
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
                         <div class="input-group">
                             <label>Type of Organization</label>
-                            <select required>
+                            <select name="orgType" required>
                                 <option value="">Select Category</option>
                                 <option value="industry">Designated Consumer / Industry</option>
                                 <option value="esco">ESCO / Em-AEA Firm</option>
@@ -133,19 +133,19 @@
                         </div>
                         <div class="input-group">
                             <label>Website URL</label>
-                            <input type="url" placeholder="https://www.example.com">
+                            <input name="website" type="url" placeholder="https://www.example.com">
                         </div>
                     </div>
 
                     <div class="input-group">
                         <label>Nature of Business / Services</label>
-                        <textarea rows="3" placeholder="Briefly describe your products or services related to energy/environment" required></textarea>
+                        <textarea name="business" rows="3" placeholder="Briefly describe your products or services related to energy/environment" required></textarea>
                     </div>
 
                     <div style="padding-top: 1rem; border-top: 1px solid var(--glass);">
                         <h4 style="margin-bottom: 1.5rem; color: var(--primary);">Office Address</h4>
                         <div class="input-group">
-                            <textarea rows="4" placeholder="Full Postal Address with Pin Code" required></textarea>
+                            <textarea name="officeAddress" rows="4" placeholder="Full Postal Address with Pin Code" required></textarea>
                         </div>
                     </div>
 
@@ -154,21 +154,21 @@
                         <div class="form-grid-2">
                             <div class="input-group">
                                 <label>Name</label>
-                                <input type="text" placeholder="Full Name" required>
+                                <input name="contactName" type="text" placeholder="Full Name" required>
                             </div>
                             <div class="input-group">
                                 <label>Designation</label>
-                                <input type="text" placeholder="Designation" required>
+                                <input name="designation" type="text" placeholder="Designation" required>
                             </div>
                         </div>
                         <div class="form-grid-2" style="margin-top: 1.5rem;">
                             <div class="input-group">
                                 <label>Mobile Number</label>
-                                <input type="tel" placeholder="+91 XXXXX XXXXX" required>
+                                <input name="mobile" type="tel" placeholder="+91 XXXXX XXXXX" required>
                             </div>
                             <div class="input-group">
                                 <label>Email Address</label>
-                                <input type="email" placeholder="email@organization.com" required>
+                                <input name="email" type="email" placeholder="email@organization.com" required>
                             </div>
                         </div>
                     </div>
@@ -178,11 +178,11 @@
                         <div class="form-grid-2">
                             <div class="input-group">
                                 <label>Nominee 1 Name</label>
-                                <input type="text" placeholder="Full Name">
+                                <input name="nominee1" type="text" placeholder="Full Name">
                             </div>
                             <div class="input-group">
                                 <label>Nominee 2 Name</label>
-                                <input type="text" placeholder="Full Name">
+                                <input name="nominee2" type="text" placeholder="Full Name">
                             </div>
                         </div>
                     </div>
@@ -193,35 +193,35 @@
                         <div class="form-grid-2">
                             <div class="input-group">
                                 <label>Membership Amount (INR)</label>
-                                <input type="text" value="11000" readonly style="background: rgba(255,255,255,0.05);">
+                                <input name="amount" type="text" value="11000" readonly style="background: rgba(255,255,255,0.05);">
                             </div>
                             <div class="input-group">
                                 <label>Date of Payment</label>
-                                <input type="date" required>
+                                <input name="paymentDate" type="date" required>
                             </div>
                         </div>
                         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.5rem;">
                             <div class="input-group">
                                 <label>Payment Mode</label>
-                                <select id="payment-mode-org" required>
+                                <select name="paymentMode" id="payment-mode-org" required>
                                     <option value="upi">UPI / Online Transfer</option>
                                     <option value="cheque">Cheque / Demand Draft</option>
                                 </select>
                             </div>
                             <div class="input-group" id="ref-group-org">
                                 <label id="ref-label-org">UPI Transaction ID / Ref No.</label>
-                                <input type="text" placeholder="Enter Transaction ID" required>
+                                <input name="paymentRef" type="text" placeholder="Enter Transaction ID" required>
                             </div>
                         </div>
                         <div class="input-group" id="bank-group-org" style="margin-top: 1.5rem; display: none;">
                             <label>Drawn on (Bank Name & Branch)</label>
-                            <input type="text" placeholder="e.g. SBI, Main Branch">
+                            <input name="bank" type="text" placeholder="e.g. SBI, Main Branch">
                         </div>
                     </div>
 
                     <div class="input-group" style="margin-top: 1rem;">
                         <label style="display: flex; align-items: flex-start; gap: 12px; cursor: pointer;">
-                            <input type="checkbox" style="width: auto; margin-top: 6px;" required>
+                            <input name="declaration" value="Yes" type="checkbox" style="width: auto; margin-top: 6px;" required>
                             <span style="font-size: 0.95rem; line-height: 1.6;">We solemnly affirm that the information furnished above is true. If admitted as an Organizational Member, we undertake to abide by the Rules and Regulations of the Association.</span>
                         </label>
                     </div>
@@ -318,6 +318,7 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="forms.js"></script>
     <script>
         // Payment Toggle Logic
         document.getElementById('payment-mode-org').addEventListener('change', function() {

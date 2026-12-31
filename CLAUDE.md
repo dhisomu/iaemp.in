@@ -18,6 +18,7 @@ Public website of the Indian Association of Energy Management Professionals (fou
 | `contact.html` | Office addresses and contact form |
 | `style.css` | Shared theme (CSS variables in `:root`), breakpoints at 1200, 992, 768 and 480px |
 | `script.js` | Header scroll state, reveal-on-scroll, smooth anchors, mobile menu |
+| `forms.js` | Sends the four forms to Google Forms |
 | `assets/2026CentralCouncil/` | Council photos |
 | `assets/` | Source documents (invitations, guidelines, office bearer files) |
 
@@ -25,7 +26,8 @@ Public website of the Indian Association of Energy Management Professionals (fou
 - Header, nav and footer are copied into all six HTML pages. Change all six together.
 - Much styling is inline `style` attributes, which override `style.css`.
 - Photo filenames contain spaces, some doubled or trailing. Copy them exactly: hosting is case and space sensitive.
-- The membership and contact forms are front-end only. They have no submission backend.
+- The membership and contact forms post to Google Forms through `forms.js`. A new field needs a Google Form question, a `name` on the input and its entry ID in `forms.js`.
+- Google does not let the page read the reply, so after changing a form, send a test entry and check the response sheet.
 - Add-record and payment-mode scripts are inline at the bottom of each membership page.
 
 ## Preview locally

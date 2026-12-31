@@ -134,47 +134,47 @@
             </div>
 
             <div class="contact-form-card" style="max-width: 1000px; margin: 0 auto;">
-                <form class="contact-form">
+                <form method="post" data-form="student" class="contact-form">
                     <div class="form-grid-3">
                         <div class="input-group">
                             <label>Surname</label>
-                            <input type="text" placeholder="Surname" required>
+                            <input name="surname" type="text" placeholder="Surname" required>
                         </div>
                         <div class="input-group">
                             <label>First Name</label>
-                            <input type="text" placeholder="First Name" required>
+                            <input name="firstName" type="text" placeholder="First Name" required>
                         </div>
                         <div class="input-group">
                             <label>Middle Name</label>
-                            <input type="text" placeholder="Middle Name">
+                            <input name="middleName" type="text" placeholder="Middle Name">
                         </div>
                     </div>
 
                     <div class="form-grid-2">
                         <div class="input-group">
                             <label>Father's Name</label>
-                            <input type="text" placeholder="Father's Name" required>
+                            <input name="fatherName" type="text" placeholder="Father's Name" required>
                         </div>
                         <div class="input-group">
                             <label>Date of Birth</label>
-                            <input type="date" required>
+                            <input name="dob" type="date" required>
                         </div>
                     </div>
 
                     <div class="form-grid-2">
                         <div class="input-group">
                             <label>Mobile Number</label>
-                            <input type="tel" placeholder="+91 XXXXX XXXXX" required>
+                            <input name="mobile" type="tel" placeholder="+91 XXXXX XXXXX" required>
                         </div>
                         <div class="input-group">
                             <label>Email Address</label>
-                            <input type="email" placeholder="email@example.com" required>
+                            <input name="email" type="email" placeholder="email@example.com" required>
                         </div>
                     </div>
 
                     <div class="input-group">
                         <label>Preferred Mailing Option</label>
-                        <select required>
+                        <select name="mailing" required>
                             <option value="email">Email</option>
                             <option value="business">Business Address</option>
                             <option value="home">Home Address</option>
@@ -184,17 +184,17 @@
                     <div class="form-grid-2">
                         <div class="input-group">
                             <label>Home Address</label>
-                            <textarea rows="4" placeholder="Full Postal Address with Pin Code" required></textarea>
+                            <textarea name="homeAddress" rows="4" placeholder="Full Postal Address with Pin Code" required></textarea>
                         </div>
                         <div class="input-group">
                             <label>Business / College Address</label>
-                            <textarea rows="4" placeholder="Full College/Institute Address with Pin Code" required></textarea>
+                            <textarea name="businessAddress" rows="4" placeholder="Full College/Institute Address with Pin Code" required></textarea>
                         </div>
                     </div>
 
                     <div class="input-group">
                         <label>Brief Description of Specialisation</label>
-                        <textarea rows="4" style="overflow-y: auto; resize: vertical;" placeholder="e.g. Energy Management, Renewable Energy, Industrial Automation, etc."></textarea>
+                        <textarea name="specialisation" rows="4" style="overflow-y: auto; resize: vertical;" placeholder="e.g. Energy Management, Renewable Energy, Industrial Automation, etc."></textarea>
                     </div>
 
                     <!-- Educational Record Section -->
@@ -223,28 +223,28 @@
                             <label style="margin-bottom: 1rem; display: block;">What are you looking for from IAEMP? (Select all that apply)</label>
                             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
                                 <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-size: 0.9rem; color: var(--text-muted);">
-                                    <input type="checkbox" name="interest" value="networking" style="width: auto;"> Networking with Professionals
+                                    <input name="interests" type="checkbox" value="networking" style="width: auto;"> Networking with Professionals
                                 </label>
                                 <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-size: 0.9rem; color: var(--text-muted);">
-                                    <input type="checkbox" name="interest" value="internship" style="width: auto;"> Internship Opportunities
+                                    <input name="interests" type="checkbox" value="internship" style="width: auto;"> Internship Opportunities
                                 </label>
                                 <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-size: 0.9rem; color: var(--text-muted);">
-                                    <input type="checkbox" name="interest" value="knowledge" style="width: auto;"> Technical Knowledge & Research
+                                    <input name="interests" type="checkbox" value="knowledge" style="width: auto;"> Technical Knowledge & Research
                                 </label>
                                 <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-size: 0.9rem; color: var(--text-muted);">
-                                    <input type="checkbox" name="interest" value="certification" style="width: auto;"> Certification & Training
+                                    <input name="interests" type="checkbox" value="certification" style="width: auto;"> Certification & Training
                                 </label>
                                 <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-size: 0.9rem; color: var(--text-muted);">
-                                    <input type="checkbox" name="interest" value="events" style="width: auto;"> Participation in Energy Events
+                                    <input name="interests" type="checkbox" value="events" style="width: auto;"> Participation in Energy Events
                                 </label>
                                 <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-size: 0.9rem; color: var(--text-muted);">
-                                    <input type="checkbox" name="interest" value="mentorship" style="width: auto;"> Mentorship from Life Members
+                                    <input name="interests" type="checkbox" value="mentorship" style="width: auto;"> Mentorship from Life Members
                                 </label>
                             </div>
                         </div>
                         <div class="input-group">
                             <label>Why are you joining IAEMP as a student member?</label>
-                            <textarea rows="4" style="overflow-y: auto; resize: vertical;" placeholder="Your motivation and goals..."></textarea>
+                            <textarea name="motivation" rows="4" style="overflow-y: auto; resize: vertical;" placeholder="Your motivation and goals..."></textarea>
                         </div>
                     </div>
 
@@ -254,11 +254,11 @@
                         <div class="form-grid-2">
                             <div class="input-group">
                                 <label>Reference Name</label>
-                                <input type="text" placeholder="Name of Person Recommending">
+                                <input name="referenceName" type="text" placeholder="Name of Person Recommending">
                             </div>
                             <div class="input-group">
                                 <label>Relationship & Years Known</label>
-                                <input type="text" placeholder="e.g. Professor, 3 Years">
+                                <input name="referenceRelation" type="text" placeholder="e.g. Professor, 3 Years">
                             </div>
                         </div>
                     </div>
@@ -269,35 +269,35 @@
                         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
                             <div class="input-group">
                                 <label>Membership Amount (INR)</label>
-                                <input type="text" value="500" readonly style="background: rgba(255,255,255,0.05);">
+                                <input name="amount" type="text" value="500" readonly style="background: rgba(255,255,255,0.05);">
                             </div>
                             <div class="input-group">
                                 <label>Date of Payment</label>
-                                <input type="date" required>
+                                <input name="paymentDate" type="date" required>
                             </div>
                         </div>
                         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.5rem;">
                             <div class="input-group">
                                 <label>Payment Mode</label>
-                                <select id="payment-mode-student" required>
+                                <select name="paymentMode" id="payment-mode-student" required>
                                     <option value="upi">UPI / Online Transfer</option>
                                     <option value="cheque">Cheque / Demand Draft</option>
                                 </select>
                             </div>
                             <div class="input-group" id="ref-group-student">
                                 <label id="ref-label-student">UPI Transaction ID / Ref No.</label>
-                                <input type="text" placeholder="Enter Transaction ID" required>
+                                <input name="paymentRef" type="text" placeholder="Enter Transaction ID" required>
                             </div>
                         </div>
                         <div class="input-group" id="bank-group-student" style="margin-top: 1.5rem; display: none;">
                             <label>Drawn on (Bank Name & Branch)</label>
-                            <input type="text" placeholder="e.g. SBI, Main Branch">
+                            <input name="bank" type="text" placeholder="e.g. SBI, Main Branch">
                         </div>
                     </div>
 
                     <div class="input-group" style="margin-top: 1rem;">
                         <label style="display: flex; align-items: flex-start; gap: 12px; cursor: pointer;">
-                            <input type="checkbox" style="width: auto; margin-top: 6px;" required>
+                            <input name="declaration" value="Yes" type="checkbox" style="width: auto; margin-top: 6px;" required>
                             <span style="font-size: 0.95rem; line-height: 1.6;">I solemnly affirm and declare that the information furnished above is true and correct. I hereby undertake that if admitted as a member of the Association, I shall be bound by the Rules and Regulations and Bye-laws made there under and as amended from time to time.</span>
                         </label>
                     </div>
@@ -395,6 +395,7 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="forms.js"></script>
     <script>
         document.getElementById('add-education').addEventListener('click', function() {
             const container = document.getElementById('education-fields');

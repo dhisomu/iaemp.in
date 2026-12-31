@@ -96,24 +96,24 @@
 
                 <!-- Right: Contact Form -->
                 <div class="contact-form-card">
-                    <form action="#" class="contact-form">
+                    <form method="post" data-form="contact" class="contact-form">
                         <div class="input-grid">
                             <div class="input-group">
                                 <label>First Name</label>
-                                <input type="text" placeholder="John">
+                                <input name="firstName" required type="text" placeholder="John">
                             </div>
                             <div class="input-group">
                                 <label>Last Name</label>
-                                <input type="text" placeholder="Doe">
+                                <input name="lastName" type="text" placeholder="Doe">
                             </div>
                         </div>
                         <div class="input-group">
                             <label>Email Address</label>
-                            <input type="email" placeholder="john@example.com">
+                            <input name="email" required type="email" placeholder="john@example.com">
                         </div>
                         <div class="input-group">
                             <label>How can we help?</label>
-                            <select>
+                            <select name="topic">
                                 <option>Membership Query</option>
                                 <option>Certification Support</option>
                                 <option>Urja Watch Submission</option>
@@ -122,7 +122,7 @@
                         </div>
                         <div class="input-group">
                             <label>Message</label>
-                            <textarea placeholder="Write your message here..." rows="5"></textarea>
+                            <textarea name="message" required placeholder="Write your message here..." rows="5"></textarea>
                         </div>
                         <button type="submit" class="cta-btn" style="width: 100%;">Send Message</button>
                     </form>
@@ -173,6 +173,7 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="forms.js"></script>
 </body>
 
 </html>
