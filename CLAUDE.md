@@ -13,6 +13,8 @@ Public website of the Indian Association of Energy Management Professionals (fou
 |---|---|
 | `index.html` | Home: hero, ecosystem cards, Urja Watch publication, membership tiers |
 | `history.html` | Heritage page: pioneers, presidents, timeline, archive, objectives (the home page leads with this history) |
+| `blog.html`, `blog-*.html` | Article list and one page per article (copied from the Coimbatore chapter blog) |
+| `community.html` | Question and view form (uses the contact Google Form), volunteering, chapter |
 | `publications/` | The Urja Watch issues offered on the site |
 | `central-council.html` | 2026 Central Council profiles (page-specific CSS inline) |
 | `individual-membership.html` | Life membership, fee INR 6,000 |
@@ -26,7 +28,7 @@ Public website of the Indian Association of Energy Management Professionals (fou
 | `assets/` | Source documents (invitations, guidelines, office bearer files) |
 
 ## Conventions and gotchas
-- Header, nav and footer are copied into all seven HTML pages. Change all seven together.
+- Header, nav and footer are copied into all HTML pages. Change them all together.
 - Much styling is inline `style` attributes, which override `style.css`.
 - Photo filenames contain spaces, some doubled or trailing. Copy them exactly: hosting is case and space sensitive.
 - The membership and contact forms post to Google Forms through `forms.js`. A new field needs a Google Form question, a `name` on the input and its entry ID in `forms.js`.
@@ -35,3 +37,6 @@ Public website of the Indian Association of Energy Management Professionals (fou
 
 ## Preview locally
 `python -m http.server 8000` from the repo root, then open http://localhost:8000.
+
+## Adding a blog article
+Copy an existing `blog-*.html`, replace the title and text, and add a `post-card` link in `blog.html`.

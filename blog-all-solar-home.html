@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don&#x27;t Pay electricity Bill ... Don&#x27;t buy LPG for cooking ... | IAEMP</title>
+    <meta name="description" content="Is there any one who is using 100 % Solar power for one&#x27;s home ? Is that Energy Ambassador in India ? Yess.... In TamilNadu ? yess .... Is residential ...">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header id="header" class="scrolled">
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="IAEMP Logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">Our History</a></li>
+                <li><a href="central-council.html">Central Council</a></li>
+                <li><a href="index.html#publications">Publications</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Community <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="blog.html">Blog</a>
+                        <a href="community.html">Ask and Discuss</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Membership <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="individual-membership.html">Individual</a>
+                        <a href="organization-membership.html">Organization</a>
+                        <a href="student-membership.html">Student</a>
+                    </div>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions" style="display: flex; gap: 1rem; align-items: center;">
+            <a href="index.html#membership" class="cta-btn join-btn" style="padding: 0.8rem 2rem; font-size: 0.9rem;">Join IAEMP Now</a>
+            <div class="mobile-nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="history-hero">
+        <div class="content-container history-narrow">
+            <h1 class="post-title">Don&#x27;t Pay electricity Bill ... Don&#x27;t buy LPG for cooking ...</h1>
+        </div>
+    </section>
+
+    <section class="history-section">
+        <div class="content-container history-narrow">
+            <p class="post-meta">By Dr.Somasundaram Balasubramaniam, 13 April 2021</p>
+            <div class="post-body">
+                <p>Is there any one who is using 100 % Solar power for one&#x27;s home ?</p>
+                <p>Is that Energy Ambassador in India ? Yess....</p>
+                <p>In TamilNadu ? yess ....</p>
+                <p>Is residential distributed generation possible ? a big Yess...</p>
+                <p>What .... one man is using only solar power for years ...</p>
+                <p>not paying electricity bill,</p>
+                <p>not using LPG ...</p>
+                <p>and he is giving his secret free ... completely free.... lets find it how ...</p>
+                <p>I hear many question when people talk about sustainability.</p>
+                <p>I too had this question in mind... luckily i saw this video courtesy : Sakalakala tv Mr.Arunai Sundar ... In a white board this expert (Mr.Viswanath) who not only talks (like me) but also walk the talk ...</p>
+                <p>I appeal to my colleagues from IAEMP to capture this knowledge and create a simple implementable design for the benefit of all.</p>
+                <p>What i understand is (a clear view at 17:05 of the video)</p>
+                <ul class="bullets"><li>16 number of 12 V DC battery of capacity 200 AH is used for energy storage. (Center point earthed).</li><li>Two circuits with individual protection MCBEssential Load - 6 Amps 2 pole * 2 numbers Heavy Load - 25 Amps 2 PoleCut off circuits for safety (his secret recipe)R1 (avoid over charging of battery it cuts off the charging at 230 V DC) &amp; R2 (to avoid over draining of battery it cuts off the heavy load at 175 V DC) SMPS type charge controller</li></ul>
+                <p>In this video Mr.Viswanath appeals to the learned community of engineers to validate his work. I feel that we need to deep dive and go through his design and learn from his experience.</p>
+                <p>On the generation side he suggest us to use either</p>
+                <ul class="bullets"><li>7 * 315 W 72 Cell Panel or</li><li>8 * 240 W 60 Cell panel</li></ul>
+                <p>Instead of a charge controller he is using a voltage based cut off (R1 contactor capacity 32 Amps 440 V - [i think he is using a 3 phase contactor for DC use] at the input side from the solar panel. R1 contactor switches ON at 208 V DC and drops (switches OFF) at 230 V DC in order to avoid over charging of the battery &amp; take care of the battery life. See below how he is creating a high and low voltage cut off circuitry with PID controller.</p>
+                <p>In the energy storage side he proposed the below protection circuit shown below</p>
+                <p>Below is his suggestion at the Solar Panel side protection a 10A10 diode for reverse protection, please note all the PV panels should have internal reverse projection circuitry. As a thumb rule he suggest (at 14:28 min in the video) if the battery pack is 230 V DC max then the panel should be made such a way the peak voltage is 240 V DC for better performance and life of the battery.</p>
+                <p>In the load side he proposes to use equipment&#x27;s like induction stoves, mixes, exhaust fan etc., which are either directly running in DC or can work with a DC to AC inverter. watch the below video if you want to see his home with the equipment&#x27;s which works on DC.</p>
+                <p>He also propose to have the battery in outdoor airy place so that the battery breathes in moisture (it is his view) at 3.38 min in the video.</p>
+                <p>thank you Mr.Viswanath and Sakalakala Tv || Arunai Sundar ||.</p>
+                <p>This is our expert Mr.Viswanath - for his contacts (whatsapp only) please see video description at https://www.youtube.com/watch?v=UDPYu0Fa7fQ</p>
+                <p>Disclaimer: all the above are my personal views &amp; please validate the facts &amp; figures before applying.</p>
+            </div>
+            <p class="history-note">First published on the <a href="https://iaempcbe.wixsite.com/iaempcbe/post/don-t-pay-electricity-bill-don-t-buy-lpg-for-cooking" target="_blank" rel="noopener">IAEMP Coimbatore Chapter blog</a>, where you can see its pictures. Views are the author's own.</p>
+            <p class="history-more"><a href="blog.html" class="btn-secondary">All articles</a><a href="community.html" class="cta-btn">Share your view</a></p>
+        </div>
+    </section>
+
+    <footer id="join">
+        <div class="footer-container" style="max-width: 1400px; margin: 0 auto; padding: 0 8%;">
+            <div style="margin-bottom: 60px;">
+                <img src="logo.png" alt="IAEMP" style="height: 60px; margin-bottom: 40px;">
+                <div class="footer-grid">
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Administrative Office</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.8;">
+                            IAEMP, K-8-82, Kalinga Nagar,<br>
+                            Ghatikia, Bhubaneswar-751029<br>
+                            Odisha, India<br>
+                            <i class="fas fa-phone" style="margin-right: 8px; margin-top: 10px;"></i> 07739802112<br>
+                            <i class="fas fa-envelope" style="margin-right: 8px;"></i> iaempodisha@gmail.com
+                        </p>
+                    </div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Registered Office</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.8;">
+                            7, Tirumala Commercial Complex,<br>
+                            Paradise Circle, Secunderabad,<br>
+                            Telangana – 500 003<br>
+                            <i class="fas fa-phone" style="margin-right: 8px; margin-top: 10px;"></i> 040 27810214
+                        </p>
+                    </div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Connect</h4>
+                        <div style="display: flex; gap: 1.5rem; margin-bottom: 30px; padding-top: 10px;">
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <a href="contact.html" class="cta-btn" style="padding: 0.6rem 1.5rem; font-size: 0.85rem;">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align: center; color: var(--text-muted); font-size: 0.8rem; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.05);">
+                &copy; 2026 IAEMP India. Professional Body of Energy Managers & Auditors.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

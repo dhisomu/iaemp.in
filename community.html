@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community | IAEMP</title>
+    <meta name="description" content="Ask questions, share your view, volunteer and meet the IAEMP community.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header id="header" class="scrolled">
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="IAEMP Logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">Our History</a></li>
+                <li><a href="central-council.html">Central Council</a></li>
+                <li><a href="index.html#publications">Publications</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Community <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="blog.html">Blog</a>
+                        <a href="community.html">Ask and Discuss</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Membership <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="individual-membership.html">Individual</a>
+                        <a href="organization-membership.html">Organization</a>
+                        <a href="student-membership.html">Student</a>
+                    </div>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions" style="display: flex; gap: 1rem; align-items: center;">
+            <a href="index.html#membership" class="cta-btn join-btn" style="padding: 0.8rem 2rem; font-size: 0.9rem;">Join IAEMP Now</a>
+            <div class="mobile-nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="history-hero">
+        <div class="content-container">
+            <h1>Our <span class="text-gradient">Community</span></h1>
+            <p>Ask, discuss, contribute and volunteer. IAEMP has been built by members helping one another.</p>
+        </div>
+    </section>
+
+    <section class="history-section">
+        <div class="content-container history-narrow">
+            <h2 id="ask">Ask a Question or Share Your View</h2>
+            <p class="history-note">Your message goes to the IAEMP team, who reply by email. It is not shown publicly on this site.</p>
+            <div class="contact-form-card">
+                <form method="post" data-form="contact" class="contact-form">
+                    <div class="input-grid">
+                        <div class="input-group"><label for="q-first">First Name</label><input id="q-first" name="firstName" type="text" required></div>
+                        <div class="input-group"><label for="q-last">Last Name</label><input id="q-last" name="lastName" type="text"></div>
+                    </div>
+                    <div class="input-group"><label for="q-email">Email Address</label><input id="q-email" name="email" type="email" required></div>
+                    <div class="input-group">
+                        <label for="q-topic">This is</label>
+                        <select id="q-topic" name="topic">
+                            <option>Community: Technical question</option>
+                            <option>Community: View or suggestion</option>
+                            <option>Community: Article for the blog</option>
+                            <option>Community: I want to volunteer</option>
+                        </select>
+                    </div>
+                    <div class="input-group"><label for="q-msg">Message</label><textarea id="q-msg" name="message" rows="6" required></textarea></div>
+                    <button type="submit" class="cta-btn" style="width: 100%;">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="history-section history-alt">
+        <div class="content-container history-narrow">
+            <h2>Volunteer With Us</h2>
+            <p class="history-note">As a working professional in Energy Management, you will find the network of experts in this field from whom you can get mutually inspired and take your energy management initiatives to the next level, which includes resources like measurement instruments, guides, webinars, conferences, working papers etc., You will also get an invite to join the whatsapp group where you can have live interaction with like minded professionals pan India.</p>
+            <p class="history-more"><a href="index.html#membership" class="cta-btn">Become a member</a></p>
+        </div>
+    </section>
+
+    <section class="history-section">
+        <div class="content-container history-narrow">
+            <h2>Coimbatore Chapter</h2>
+            <p class="history-note">Established in 2016 and driven by Energy Auditors, Energy Managers and professionals from industry and academia. It runs training, technology development and awareness programmes for students and professionals, energy audits and the Energy Ambassador programme.</p>
+            <ul class="bullets">
+                <li>Knowledge sharing through webinars</li>
+                <li>Helping the fraternity adopt new technologies</li>
+                <li>A networking platform</li>
+                <li>Industry and academia partnership</li>
+                <li>Yearly Energy Ambassador event, student chapters and workshops</li>
+            </ul>
+            <p class="history-more"><a href="https://iaempcbe.wixsite.com/iaempcbe" class="btn-secondary" target="_blank" rel="noopener">Visit the chapter site</a><a href="index.html#videos" class="btn-secondary">Watch our videos</a></p>
+        </div>
+    </section>
+
+    <footer id="join">
+        <div class="footer-container" style="max-width: 1400px; margin: 0 auto; padding: 0 8%;">
+            <div style="margin-bottom: 60px;">
+                <img src="logo.png" alt="IAEMP" style="height: 60px; margin-bottom: 40px;">
+                <div class="footer-grid">
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Administrative Office</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.8;">
+                            IAEMP, K-8-82, Kalinga Nagar,<br>
+                            Ghatikia, Bhubaneswar-751029<br>
+                            Odisha, India<br>
+                            <i class="fas fa-phone" style="margin-right: 8px; margin-top: 10px;"></i> 07739802112<br>
+                            <i class="fas fa-envelope" style="margin-right: 8px;"></i> iaempodisha@gmail.com
+                        </p>
+                    </div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Registered Office</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.8;">
+                            7, Tirumala Commercial Complex,<br>
+                            Paradise Circle, Secunderabad,<br>
+                            Telangana – 500 003<br>
+                            <i class="fas fa-phone" style="margin-right: 8px; margin-top: 10px;"></i> 040 27810214
+                        </p>
+                    </div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Connect</h4>
+                        <div style="display: flex; gap: 1.5rem; margin-bottom: 30px; padding-top: 10px;">
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <a href="contact.html" class="cta-btn" style="padding: 0.6rem 1.5rem; font-size: 0.85rem;">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align: center; color: var(--text-muted); font-size: 0.8rem; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.05);">
+                &copy; 2026 IAEMP India. Professional Body of Energy Managers & Auditors.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="forms.js"></script>
+</body>
+
+</html>

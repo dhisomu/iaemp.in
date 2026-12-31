@@ -483,53 +483,50 @@ section {
   margin-top: 3rem;
 }
 
-/* Keep the header on one line on laptop screens, now that it has six links. */
-.join-btn {
-  white-space: nowrap;
-}
-
-@media (min-width: 993px) and (max-width: 1500px) {
-  header,
-  header.scrolled {
-    padding-left: 3%;
-    padding-right: 3%;
+@media (max-width: 992px) {
+  .logo {
+    min-width: 0;
   }
 
-  nav ul {
-    gap: 1.4rem;
+  header .logo img {
+    height: auto;
+    width: 100%;
+    max-width: 270px;
   }
 
-  nav ul li {
-    white-space: nowrap;
-  }
-
-  .logo img {
-    height: 55px;
+  .header-actions {
+    flex-shrink: 0;
   }
 }
 
-@media (min-width: 993px) and (max-width: 1200px) {
-  header,
-  header.scrolled {
-    padding-left: 2%;
-    padding-right: 2%;
+@media (max-width: 600px) {
+  .header-actions .join-btn {
+    display: none;
   }
 
-  nav ul {
-    gap: 0.7rem;
+  .logo {
+    margin-right: 1rem;
+  }
+}
+
+/* The footer logo has a fixed height; keep it inside narrow screens. */
+footer img {
+  max-width: 100%;
+  object-fit: contain;
+  object-position: left;
+}
+
+@media (max-width: 480px) {
+  .info-grid {
+    grid-template-columns: 1fr;
   }
 
-  nav ul li a {
-    font-size: 0.85rem;
+  .contact-grid > * {
+    min-width: 0;
   }
 
-  .logo img {
-    height: 42px;
-  }
-
-  .join-btn {
-    padding: 0.6rem 1rem !important;
-    font-size: 0.8rem !important;
+  .contact-grid p {
+    overflow-wrap: anywhere;
   }
 }
 
@@ -640,52 +637,67 @@ blockquote cite {
   background: #fff;
 }
 
-/* Phones: the wide logo must not push the menu button off screen. */
-@media (max-width: 992px) {
-  .logo {
-    min-width: 0;
-  }
-
-  .logo img {
-    height: auto;
-    width: 100%;
-    max-width: 270px;
-  }
-
-  .header-actions {
-    flex-shrink: 0;
-  }
+/* Blog */
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  gap: 1.5rem;
 }
 
-@media (max-width: 600px) {
-  .header-actions .join-btn {
-    display: none;
-  }
-
-  .logo {
-    margin-right: 1rem;
-  }
+.post-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  background: var(--card-bg);
+  border: 1px solid var(--glass);
+  border-radius: 20px;
+  padding: 1.8rem;
 }
 
-/* The footer logo has a fixed height; keep it inside narrow screens. */
-footer img {
-  max-width: 100%;
-  object-fit: contain;
-  object-position: left;
+.history-alt .post-card {
+  background: var(--bg);
 }
 
-@media (max-width: 480px) {
-  .info-grid {
-    grid-template-columns: 1fr;
-  }
+.post-card:hover {
+  border-color: var(--primary);
+}
 
-  .contact-grid > * {
-    min-width: 0;
-  }
+.post-card span,
+.post-card p,
+.post-meta {
+  color: var(--text-muted);
+}
 
-  .contact-grid p {
-    overflow-wrap: anywhere;
-  }
+.post-card span {
+  font-size: 0.85rem;
+}
+
+.post-card strong {
+  margin-top: auto;
+  color: var(--primary);
+  font-size: 0.9rem;
+}
+
+.history-hero h1.post-title {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  line-height: 1.2;
+}
+
+.post-body {
+  overflow-wrap: anywhere;
+  margin: 2rem 0;
+}
+
+.post-body p,
+.post-body h2,
+.post-body h3,
+.post-body ul {
+  margin-bottom: 1rem;
+}
+
+.history-note a {
+  color: var(--primary);
+  text-decoration: underline;
 }
 
 /* Footer */
@@ -999,5 +1011,114 @@ footer {
   .hero-btns .btn-secondary {
     width: 100%;
     text-align: center;
+  }
+}
+
+/* Header. Keep these rules last so they override the older breakpoints. */
+.join-btn {
+  white-space: nowrap;
+}
+
+@media (min-width: 1201px) {
+  header,
+  header.scrolled {
+    padding-left: 2%;
+    padding-right: 2%;
+    gap: 1rem;
+  }
+
+  header nav ul {
+    gap: clamp(0.8rem, 1.3vw, 2rem);
+  }
+
+  header nav ul li {
+    white-space: nowrap;
+  }
+
+  header nav ul li a {
+    font-size: clamp(0.82rem, 0.95vw, 1rem);
+  }
+
+  header .logo img {
+    height: clamp(32px, 2.9vw, 56px);
+    width: auto;
+  }
+
+  header .header-actions .join-btn {
+    padding: 0.6rem 1rem !important;
+    font-size: 0.8rem !important;
+  }
+}
+
+/* Slide-out menu up to 1200px: there is no room for the full row below that. */
+@media (max-width: 1200px) {
+  header nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: min(300px, 85vw);
+    height: 100vh;
+    overflow-y: auto;
+    background: var(--bg-alt);
+    display: flex;
+    flex-direction: column;
+    padding: 90px 36px 40px;
+    transition: var(--transition);
+    z-index: 1000;
+    border-left: 1px solid var(--glass);
+  }
+
+  header nav.active {
+    right: 0;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    gap: 1.4rem;
+  }
+
+  header nav ul li a {
+    font-size: 1.1rem;
+  }
+
+  header nav .dropdown-content {
+    position: static;
+    display: block;
+    opacity: 1;
+    transform: none;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    padding: 6px 16px;
+    min-width: unset;
+  }
+
+  header nav .dropdown-content a {
+    padding: 8px 0;
+  }
+
+  header .mobile-nav-toggle {
+    display: block;
+  }
+
+  header .logo {
+    min-width: 0;
+    margin-right: 1rem;
+  }
+
+  header .logo img {
+    height: auto;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  header .header-actions {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  header .header-actions .join-btn {
+    display: none;
   }
 }

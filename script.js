@@ -79,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Close mobile menu on link click
-    document.querySelectorAll('nav ul li a').forEach(link => {
+    document.querySelectorAll('nav ul li a:not(.dropbtn)').forEach(link => {
         link.addEventListener('click', () => {
             if (nav.classList.contains('active')) {
                 nav.classList.remove('active');
