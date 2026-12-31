@@ -12,6 +12,8 @@ Public website of the Indian Association of Energy Management Professionals (fou
 | File | Purpose |
 |---|---|
 | `index.html` | Home: hero, ecosystem cards, Urja Watch publication, membership tiers |
+| `history.html` | Heritage page: pioneers, presidents, timeline, archive, objectives (the home page leads with this history) |
+| `publications/` | The Urja Watch issues offered on the site |
 | `central-council.html` | 2026 Central Council profiles (page-specific CSS inline) |
 | `individual-membership.html` | Life membership, fee INR 6,000 |
 | `organization-membership.html` | Organisation membership, fee INR 11,000 |
@@ -24,7 +26,7 @@ Public website of the Indian Association of Energy Management Professionals (fou
 | `assets/` | Source documents (invitations, guidelines, office bearer files) |
 
 ## Conventions and gotchas
-- Header, nav and footer are copied into all six HTML pages. Change all six together.
+- Header, nav and footer are copied into all seven HTML pages. Change all seven together.
 - Much styling is inline `style` attributes, which override `style.css`.
 - Photo filenames contain spaces, some doubled or trailing. Copy them exactly: hosting is case and space sensitive.
 - The membership and contact forms post to Google Forms through `forms.js`. A new field needs a Google Form question, a `name` on the input and its entry ID in `forms.js`.

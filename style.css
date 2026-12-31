@@ -374,6 +374,320 @@ section {
   text-align: center;
 }
 
+/* History page */
+.history-hero {
+  padding-top: 180px;
+  padding-bottom: 40px;
+  text-align: center;
+}
+
+.history-hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+}
+
+.history-hero p {
+  color: var(--text-muted);
+  font-size: 1.15rem;
+  max-width: 750px;
+  margin: 1rem auto 0;
+}
+
+.history-section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.history-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.history-alt {
+  background: var(--bg-alt);
+}
+
+.history-narrow {
+  max-width: 850px;
+}
+
+.timeline {
+  list-style: none;
+  border-left: 2px solid var(--primary);
+}
+
+.timeline li {
+  position: relative;
+  padding: 0 0 2rem 2rem;
+}
+
+.timeline li::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.timeline h3 {
+  color: var(--primary);
+  font-size: 1.15rem;
+}
+
+.timeline p,
+.gallery figcaption {
+  color: var(--text-muted);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 2rem;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.gallery figcaption {
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+.presidents {
+  list-style: none;
+}
+
+.presidents li {
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--glass);
+}
+
+.presidents span {
+  width: 11rem;
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+
+.history-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+/* Keep the header on one line on laptop screens, now that it has six links. */
+.join-btn {
+  white-space: nowrap;
+}
+
+@media (min-width: 993px) and (max-width: 1500px) {
+  header,
+  header.scrolled {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+
+  nav ul {
+    gap: 1.4rem;
+  }
+
+  nav ul li {
+    white-space: nowrap;
+  }
+
+  .logo img {
+    height: 55px;
+  }
+}
+
+@media (min-width: 993px) and (max-width: 1200px) {
+  header,
+  header.scrolled {
+    padding-left: 2%;
+    padding-right: 2%;
+  }
+
+  nav ul {
+    gap: 0.7rem;
+  }
+
+  nav ul li a {
+    font-size: 0.85rem;
+  }
+
+  .logo img {
+    height: 42px;
+  }
+
+  .join-btn {
+    padding: 0.6rem 1rem !important;
+    font-size: 0.8rem !important;
+  }
+}
+
+/* Heritage */
+.history-section h2 {
+  line-height: 1.2;
+}
+
+.history-sub {
+  margin-top: 3rem;
+}
+
+.salute-intro,
+.history-note {
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  max-width: 750px;
+}
+
+.honour-lead {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+  background: var(--bg);
+  border: 1px solid var(--accent);
+  border-radius: 24px;
+  padding: 2rem;
+  margin: 2rem 0;
+}
+
+.honour-lead img {
+  width: 160px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.honour-lead > div {
+  flex: 1 1 260px;
+}
+
+.honour-lead h3 {
+  font-size: 1.6rem;
+}
+
+.honour-lead span {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.honour-lead p,
+.honour p {
+  color: var(--text-muted);
+}
+
+.honour-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: 1.5rem;
+}
+
+.honour {
+  background: var(--bg);
+  border: 1px solid var(--glass);
+  border-top: 3px solid var(--accent);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.history-centre {
+  justify-content: center;
+}
+
+.bullets {
+  padding-left: 1.2rem;
+  color: var(--text-muted);
+}
+
+.bullets li {
+  margin-bottom: 0.6rem;
+}
+
+.history-hero blockquote,
+.history-section blockquote {
+  max-width: 750px;
+  margin: 2rem auto 0;
+  font-size: 1.15rem;
+  font-style: italic;
+}
+
+blockquote cite {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+
+.hero-caption.hero-caption {
+  font-size: 0.85rem;
+  margin: 1rem auto 0;
+  text-align: center;
+}
+
+.gallery img[src$="certificate.jpg"],
+.gallery img[src$="old-logo.jpg"] {
+  object-fit: contain;
+  background: #fff;
+}
+
+/* Phones: the wide logo must not push the menu button off screen. */
+@media (max-width: 992px) {
+  .logo {
+    min-width: 0;
+  }
+
+  .logo img {
+    height: auto;
+    width: 100%;
+    max-width: 270px;
+  }
+
+  .header-actions {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-actions .join-btn {
+    display: none;
+  }
+
+  .logo {
+    margin-right: 1rem;
+  }
+}
+
+/* The footer logo has a fixed height; keep it inside narrow screens. */
+footer img {
+  max-width: 100%;
+  object-fit: contain;
+  object-position: left;
+}
+
+@media (max-width: 480px) {
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid > * {
+    min-width: 0;
+  }
+
+  .contact-grid p {
+    overflow-wrap: anywhere;
+  }
+}
+
 /* Footer */
 footer {
   background: #080c14;
