@@ -360,6 +360,20 @@ section {
   color: #ff0033;
 }
 
+.video-group {
+  font-size: 1.6rem;
+  margin: 3rem 0 1.5rem;
+}
+
+.video-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 3rem;
+  text-align: center;
+}
+
 /* Footer */
 footer {
   background: #080c14;
