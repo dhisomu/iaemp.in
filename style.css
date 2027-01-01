@@ -281,7 +281,7 @@ section {
 /* About & Services */
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 3rem;
 }
 
@@ -472,6 +472,13 @@ section {
   color: var(--text-muted);
 }
 
+@media (max-width: 420px) {
+  .presidents li {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+}
+
 .history-more {
   display: flex;
   flex-wrap: wrap;
@@ -628,6 +635,8 @@ blockquote cite {
 }
 
 .gallery img[src$="certificate.jpg"],
+.gallery img[src$="library-of-congress-letter.jpg"],
+.gallery img[src$="save-energy-2007.jpg"],
 .gallery img[src$="old-logo.jpg"] {
   object-fit: contain;
   background: #fff;
@@ -645,6 +654,9 @@ blockquote cite {
 }
 
 /* Blog */
+.toons { align-items: start; }
+.gallery.toons img { height: auto; aspect-ratio: auto; background: white; }
+
 .post-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));

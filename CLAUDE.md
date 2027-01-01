@@ -15,6 +15,7 @@ Public website of the Indian Association of Energy Management Professionals (fou
 | `history.html` | Heritage page: pioneers, presidents, timeline, archive, objectives (the home page leads with this history) |
 | `blog.html`, `blog-*.html` | Article list and one page per article (copied from the Coimbatore chapter blog) |
 | `events.html` | Energy Ambassador Programme, videos, newspaper cuttings (`assets/press/`) |
+| `save-energy.html` | Awareness cartoons (`assets/awareness/`) and the home energy programme |
 | `disclaimer.html` | Full disclaimer; a short version with a link sits in every footer |
 | `urja-watch.html` | Newsletter archive; PDFs in `assets/urja-watch/`, the 2021 issue in `publications/` |
 | `practice.html` | BEE exam practice (`practice.js`, `practice.css`). Questions and explanations are in `bee-data.js`; answers follow the bold option in the official nceexam.in paper |
