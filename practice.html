@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEE Exam Practice | IAEMP</title>
+    <meta name="description" content="Free practice for the BEE Energy Manager and Energy Auditor certification exam, with explained answers.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="practice.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header id="header">
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="IAEMP Logo" width="800" height="100">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">Our History</a></li>
+                <li><a href="central-council.html">Central Council</a></li>
+                <li><a href="index.html#publications">Publications</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Community <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="practice.html">BEE Exam Practice</a>
+                        <a href="events.html">Events and Press</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="community.html">Ask and Discuss</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Membership <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="individual-membership.html">Individual</a>
+                        <a href="organization-membership.html">Organization</a>
+                        <a href="student-membership.html">Student</a>
+                    </div>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions" style="display: flex; gap: 1rem; align-items: center;">
+            <a href="index.html#membership" class="cta-btn join-btn" style="padding: 0.8rem 2rem; font-size: 0.9rem;">Join IAEMP Now</a>
+            <div class="mobile-nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="bee-hero">
+        <h1>BEE Exam <span class="text-gradient">Practice</span></h1>
+        <p>Free practice for the Energy Manager and Energy Auditor certification exam. 149 objective questions from the 25th National Certification Examination, each with an explained answer and an exam tip.</p>
+    </section>
+
+    <main class="bee">
+        <noscript><p class="bee-card">Please turn on JavaScript to use the practice tool.</p></noscript>
+
+        <div id="bee-setup">
+            <div class="bee-card">
+                <h2>1. Choose a paper</h2>
+                <div class="bee-choices">
+                    <button type="button" class="bee-choice" data-paper="1" aria-pressed="false"><strong>Paper 1</strong><span>Energy Management &amp; Energy Audit</span></button>
+                    <button type="button" class="bee-choice" data-paper="2" aria-pressed="false"><strong>Paper 2</strong><span>Thermal Utilities</span></button>
+                    <button type="button" class="bee-choice" data-paper="3" aria-pressed="false"><strong>Paper 3</strong><span>Electrical Utilities</span></button>
+                    <button type="button" class="bee-choice" data-paper="0" aria-pressed="false"><strong>All three</strong><span>Mixed practice</span></button>
+                </div>
+                <h2>2. Choose how to practise</h2>
+                <div class="bee-choices">
+                    <button type="button" class="bee-choice" data-mode="learn" aria-pressed="false"><strong>Learn</strong><span>See the answer and explanation after each question</span></button>
+                    <button type="button" class="bee-choice" data-mode="exam" aria-pressed="false"><strong>Mock test</strong><span>Timed. Answers and explanations at the end</span></button>
+                </div>
+                <div class="bee-row">
+                    <label>Topic<select id="bee-topic"></select></label>
+                    <label>Number of questions<select id="bee-count"><option value="10">10</option><option value="25">25</option><option value="50">50</option><option value="0">All</option></select></label>
+                    <label>Order<select id="bee-order"><option value="random">Shuffled</option><option value="paper">As in the paper</option></select></label>
+                </div>
+                <div class="bee-actions">
+                    <button type="button" class="bee-btn primary" id="bee-start">Start practice</button>
+                    <button type="button" class="bee-btn" id="bee-mistakes">Practise my mistakes</button>
+                </div>
+            </div>
+            <div class="bee-card">
+                <h2>Your progress</h2>
+                <div id="bee-progress"></div>
+                <p class="bee-note">Saved only in this browser. <button type="button" class="bee-link" id="bee-reset">Reset progress</button></p>
+            </div>
+        </div>
+
+        <div id="bee-quiz" hidden>
+            <div class="bee-card">
+                <div class="bee-top"><span id="bee-count-label"></span><span id="bee-score-label"></span><span class="bee-timer" id="bee-timer"></span></div>
+                <span class="bee-tag" id="bee-tag"></span>
+                <p class="bee-question" id="bee-question"></p>
+                <div id="bee-options"></div>
+                <div id="bee-feedback" aria-live="polite"></div>
+                <div class="bee-nav">
+                    <button type="button" class="bee-btn" id="bee-prev">Previous</button>
+                    <button type="button" class="bee-btn primary" id="bee-next">Next</button>
+                </div>
+            </div>
+            <div class="bee-card">
+                <div class="bee-palette" id="bee-palette"></div>
+                <div class="bee-actions" style="margin-top: 1.2rem;">
+                    <button type="button" class="bee-btn" id="bee-finish">Finish now</button>
+                    <button type="button" class="bee-link" id="bee-quit">Leave without finishing</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="bee-result" hidden>
+            <div class="bee-card">
+                <h2>Your result</h2>
+                <p class="bee-score" id="bee-result-score"></p>
+                <p id="bee-result-text" style="margin-bottom: 1.5rem;"></p>
+                <div id="bee-result-topics"></div>
+                <button type="button" class="bee-btn primary" id="bee-again">Practise again</button>
+            </div>
+            <div class="bee-card bee-review">
+                <h2>Review with explanations</h2>
+                <div id="bee-review"></div>
+            </div>
+        </div>
+
+        <div class="bee-card bee-note">
+            <h2>About these questions</h2>
+            <p>Questions, options and answers are from the Bureau of Energy Efficiency's 25th National Certification Examination (September 2025, green code), where the correct option is marked in bold. The explanations and tips are written for IAEMP practice and are not issued by BEE. Paper 2 question 38 is left out because it has no options in the published paper.</p>
+            <p>This page is a study aid and is not run by BEE or the National Productivity Council. For short and long answer questions, Paper 4, guidebooks and notifications, use the official <a href="https://nceexam.in/downloads" target="_blank" rel="noopener">nceexam.in downloads</a>. Found a mistake? <a href="contact.html">Tell us</a>.</p>
+        </div>
+    </main>
+
+    <footer id="join">
+        <div class="footer-container" style="max-width: 1400px; margin: 0 auto; padding: 0 8%;">
+            <div style="margin-bottom: 60px;">
+                <img src="logo.png" alt="IAEMP" style="height: 60px; margin-bottom: 40px;">
+                <div class="footer-grid">
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Administrative Office</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.8;">
+                            IAEMP, K-8-82, Kalinga Nagar,<br>
+                            Ghatikia, Bhubaneswar-751029<br>
+                            Odisha, India<br>
+                            <i class="fas fa-phone" style="margin-right: 8px; margin-top: 10px;"></i> 07739802112<br>
+                            <i class="fas fa-envelope" style="margin-right: 8px;"></i> iaempodisha@gmail.com
+                        </p>
+                    </div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Registered Office</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.8;">
+                            7, Tirumala Commercial Complex,<br>
+                            Paradise Circle, Secunderabad,<br>
+                            Telangana – 500 003<br>
+                            <i class="fas fa-phone" style="margin-right: 8px; margin-top: 10px;"></i> 040 27810214
+                        </p>
+                    </div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Connect</h4>
+                        <div style="display: flex; gap: 1.5rem; margin-bottom: 30px; padding-top: 10px;">
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <a href="contact.html" class="cta-btn" style="padding: 0.6rem 1.5rem; font-size: 0.85rem;">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align: center; color: var(--text-muted); font-size: 0.8rem; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.05);">
+                &copy; 2026 IAEMP India. Professional Body of Energy Managers & Auditors.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="bee-data.js"></script>
+    <script src="practice.js"></script>
+</body>
+
+</html>
