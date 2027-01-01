@@ -64,4 +64,4 @@
 .bee-review details { border-top: 1px solid rgba(255,255,255,0.08); padding: 0.8rem 0; }
 .bee-review summary { cursor: pointer; line-height: 1.5; }
 .bee-note { color: var(--text-muted); font-size: 0.85rem; line-height: 1.7; }
-.bee-note a { color: var(--primary-light); }
+.bee-hero .bee-note a, .bee-note a { color: var(--primary-light); }
