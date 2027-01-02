@@ -1185,3 +1185,14 @@ footer {
 .field-hint { color: #fbbf24; }
 .field-error:empty, .field-hint:empty { display: none; }
 .contact-form [aria-invalid="true"] { border-color: #f87171; }
+
+/* Video library */
+.video-tools input { width: 100%; max-width: 420px; padding: 0.8rem 1rem; border-radius: 12px; border: 1px solid var(--glass); background: rgba(255,255,255,0.05); color: inherit; font: inherit; }
+.video-filters { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0 2rem; }
+.video-filters button { font: inherit; font-size: 0.85rem; cursor: pointer; padding: 0.45rem 1rem; border-radius: 50px; border: 1px solid var(--glass); background: transparent; color: var(--text-muted); }
+.video-filters button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+.video-section { margin-bottom: 3.5rem; }
+.video-card[hidden], .video-section[hidden], .video-tools[hidden] { display: none; }
+.video-meta { font-size: 0.78rem; color: var(--primary); margin: 0.3rem 0; }
+.video-note { font-size: 0.88rem; color: var(--text-muted); line-height: 1.5; }
+.video-source { margin-top: 1rem; }
