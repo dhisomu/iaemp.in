@@ -26,7 +26,7 @@
 
     const addressFields = (textarea, kind) => {
         const name = textarea.name;
-        textarea.placeholder = kind === 'college' ? 'College name, street and area'
+        textarea.placeholder = kind === 'college' ? 'School or college name, street and area'
             : 'Door / flat number, street and area';
         textarea.rows = 3;
         const options = Object.keys(STATES).concat(OUTSIDE)
@@ -82,7 +82,7 @@
         }
         if (el.type === 'date') {
             if (name === 'dob') {
-                if (value > el.max) return 'You must be at least ' + el.dataset.minAge + ' years old.';
+                if (value > el.max) return 'The date of birth cannot be in the future.';
                 if (value < el.min) return 'Check the year of birth.';
             } else if (value > el.max) {
                 return 'The payment date cannot be in the future.';
@@ -138,8 +138,7 @@
         const today = isoDate(new Date());
         const { dob, paymentDate, mobile, website } = form.elements;
         if (dob) {
-            dob.dataset.minAge = form.dataset.form === 'student' ? 15 : 18;
-            dob.max = yearsAgo(dob.dataset.minAge);
+            dob.max = today;
             dob.min = yearsAgo(100);
         }
         if (paymentDate) {
