@@ -65,6 +65,30 @@
         <div class="content-container history-narrow">
             <p class="post-meta">By Dr.Somasundaram Balasubramaniam, 13 April 2021</p>
             <div class="post-body">
+                <div class="video-card post-video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=UDPYu0Fa7fQ" data-video="UDPYu0Fa7fQ" target="_blank" rel="noopener" aria-label="Play Inside the solar DC home">
+                        <img src="https://i.ytimg.com/vi/UDPYu0Fa7fQ/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Inside the solar DC home</h3>
+                    <p class="video-note">Sakalakala TV, with Arunai Sundar, 2019. In Tamil, 15 minutes.</p>
+                </div>
+                <aside class="post-note">
+                    <h2>How he does it, in brief</h2>
+                    <p>A summary of the first video, which is in Tamil, added to this page. These are Mr. Viswanathan's own statements from 2019 and have not been tested by IAEMP.</p>
+                    <ul class="bullets">
+                        <li><strong>Five years, he says,</strong> with no electricity bill, no cooking gas cylinder and no petrol or diesel, keeping those only as a backup.</li>
+                        <li><strong>One idea:</strong> do not convert solar power to AC. Sixteen 12 V batteries in series give about 200 V DC, and that feeds the house directly.</li>
+                        <li><strong>Why:</strong> he considers the inverter the biggest loss in a solar home, and one more thing to become electronic waste.</li>
+                        <li><strong>What runs on it:</strong> induction stoves, mixer, fans, an inverter refrigerator, an inverter air conditioner and television. He keeps an old inverter for older appliances that will not run on DC.</li>
+                        <li><strong>Batteries:</strong> kept in open air and topped up about once in two years, by his account.</li>
+                        <li><strong>Sharing it:</strong> he gives the drawing free, and describes small 24 V systems for poorer households, with lights and fans, using lower-grade panels at about half the market price.</li>
+                    </ul>
+                </aside>
+                <aside class="post-warning" role="note">
+                    <h2>Before you try this</h2>
+                    <p>About 200 V DC can kill, and a DC arc does not put itself out as easily as an AC one. Switches, breakers, contactors and appliances must be rated for DC at this voltage. Ask a qualified electrical engineer to design and check any installation. This page is information only, not a design approved by IAEMP.</p>
+                </aside>
                 <p>Is there any one who is using 100 % Solar power for one&#x27;s home ?</p>
                 <p>Is that Energy Ambassador in India ? Yess....</p>
                 <p>In TamilNadu ? yess ....</p>
@@ -76,21 +100,44 @@
                 <p>I hear many question when people talk about sustainability.</p>
                 <p>I too had this question in mind... luckily i saw this video courtesy : Sakalakala tv Mr.Arunai Sundar ... In a white board this expert (Mr.Viswanath) who not only talks (like me) but also walk the talk ...</p>
                 <p>I appeal to my colleagues from IAEMP to capture this knowledge and create a simple implementable design for the benefit of all.</p>
+                
+                <div class="video-card post-video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=VJRkjqK1UZg" data-video="VJRkjqK1UZg" target="_blank" rel="noopener" aria-label="Play The circuit drawing explained">
+                        <img src="https://i.ytimg.com/vi/VJRkjqK1UZg/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>The circuit drawing explained</h3>
+                    <p class="video-note">Sakalakala TV. In Tamil, 18 minutes.</p>
+                </div>
                 <p>What i understand is (a clear view at 17:05 of the video)</p>
                 <ul class="bullets"><li>16 number of 12 V DC battery of capacity 200 AH is used for energy storage. (Center point earthed).</li><li>Two circuits with individual protection MCBEssential Load - 6 Amps 2 pole * 2 numbers Heavy Load - 25 Amps 2 PoleCut off circuits for safety (his secret recipe)R1 (avoid over charging of battery it cuts off the charging at 230 V DC) &amp; R2 (to avoid over draining of battery it cuts off the heavy load at 175 V DC) SMPS type charge controller</li></ul>
+                
+                <figure class="post-figure"><a href="assets/blog/solar-home/full-design.jpg" target="_blank"><img src="assets/blog/solar-home/full-design.jpg" alt="The complete design, drawn on the whiteboard" width="1200" height="862" loading="lazy"></a><figcaption>The complete design, drawn on the whiteboard</figcaption></figure>
                 <p>In this video Mr.Viswanath appeals to the learned community of engineers to validate his work. I feel that we need to deep dive and go through his design and learn from his experience.</p>
                 <p>On the generation side he suggest us to use either</p>
                 <ul class="bullets"><li>7 * 315 W 72 Cell Panel or</li><li>8 * 240 W 60 Cell panel</li></ul>
+                
+                <figure class="post-figure"><a href="assets/blog/solar-home/panels.jpg" target="_blank"><img src="assets/blog/solar-home/panels.jpg" alt="Panel options: 7 × 315 W or 8 × 240 W" width="1200" height="675" loading="lazy"></a><figcaption>Panel options: 7 × 315 W or 8 × 240 W</figcaption></figure>
                 <p>Instead of a charge controller he is using a voltage based cut off (R1 contactor capacity 32 Amps 440 V - [i think he is using a 3 phase contactor for DC use] at the input side from the solar panel. R1 contactor switches ON at 208 V DC and drops (switches OFF) at 230 V DC in order to avoid over charging of the battery &amp; take care of the battery life. See below how he is creating a high and low voltage cut off circuitry with PID controller.</p>
+                
+                <figure class="post-figure"><a href="assets/blog/solar-home/cut-off.jpg" target="_blank"><img src="assets/blog/solar-home/cut-off.jpg" alt="High and low voltage cut-off circuit with a PID voltage indicator" width="1200" height="453" loading="lazy"></a><figcaption>High and low voltage cut-off circuit with a PID voltage indicator</figcaption></figure>
                 <p>In the energy storage side he proposed the below protection circuit shown below</p>
+                
+                <figure class="post-figure narrow"><a href="assets/blog/solar-home/battery-protection.jpg" target="_blank"><img src="assets/blog/solar-home/battery-protection.jpg" alt="Battery protection: fuse, breaker and optional centre-point earth" width="683" height="730" loading="lazy"></a><figcaption>Battery protection: fuse, breaker and optional centre-point earth</figcaption></figure>
                 <p>Below is his suggestion at the Solar Panel side protection a 10A10 diode for reverse protection, please note all the PV panels should have internal reverse projection circuitry. As a thumb rule he suggest (at 14:28 min in the video) if the battery pack is 230 V DC max then the panel should be made such a way the peak voltage is 240 V DC for better performance and life of the battery.</p>
+                
+                <figure class="post-figure narrow"><a href="assets/blog/solar-home/diode.jpg" target="_blank"><img src="assets/blog/solar-home/diode.jpg" alt="Reverse protection diode at the panel side" width="472" height="694" loading="lazy"></a><figcaption>Reverse protection diode at the panel side</figcaption></figure>
                 <p>In the load side he proposes to use equipment&#x27;s like induction stoves, mixes, exhaust fan etc., which are either directly running in DC or can work with a DC to AC inverter. watch the below video if you want to see his home with the equipment&#x27;s which works on DC.</p>
                 <p>He also propose to have the battery in outdoor airy place so that the battery breathes in moisture (it is his view) at 3.38 min in the video.</p>
+                
+                <figure class="post-figure"><a href="assets/blog/solar-home/small-design.jpg" target="_blank"><img src="assets/blog/solar-home/small-design.jpg" alt="A smaller low-voltage design with two batteries" width="1200" height="873" loading="lazy"></a><figcaption>A smaller low-voltage design with two batteries</figcaption></figure>
                 <p>thank you Mr.Viswanath and Sakalakala Tv || Arunai Sundar ||.</p>
+                
+                <figure class="post-figure narrow"><a href="assets/blog/solar-home/viswanath.jpg" target="_blank"><img src="assets/blog/solar-home/viswanath.jpg" alt="Mr. Viswanathan" width="716" height="625" loading="lazy"></a><figcaption>Mr. Viswanathan</figcaption></figure>
                 <p>This is our expert Mr.Viswanath - for his contacts (whatsapp only) please see video description at https://www.youtube.com/watch?v=UDPYu0Fa7fQ</p>
                 <p>Disclaimer: all the above are my personal views &amp; please validate the facts &amp; figures before applying.</p>
             </div>
-            <p class="history-note">First published on the <a href="https://iaempcbe.wixsite.com/iaempcbe/post/don-t-pay-electricity-bill-don-t-buy-lpg-for-cooking" target="_blank" rel="noopener">IAEMP Coimbatore Chapter blog</a>, where you can see its pictures. Views are the author's own.</p>
+            <p class="history-note">First published on the <a href="https://iaempcbe.wixsite.com/iaempcbe/post/don-t-pay-electricity-bill-don-t-buy-lpg-for-cooking" target="_blank" rel="noopener">IAEMP Coimbatore Chapter blog</a>. Pictures are from that article and come from Sakalakala TV's videos. Views are the author's own.</p>
             <p class="history-more"><a href="blog.html" class="btn-secondary">All articles</a><a href="community.html" class="cta-btn">Share your view</a></p>
         </div>
     </section>
@@ -138,6 +185,7 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="search.js"></script>
 </body>
 
 </html>
