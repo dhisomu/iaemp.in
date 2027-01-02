@@ -43,8 +43,13 @@ Public website of the Indian Association of Energy Management Professionals (fou
 - Add-record and payment-mode scripts are inline at the bottom of each membership page.
 
 ## Workflow
-- `main` is protected: change it only through a pull request, merged by the owner. Work on `drsom` (see `README.md`).
-- The `preview` remote (`dhisomu/iaemp-preview`) publishes `drsom` at https://dhisomu.github.io/iaemp-preview/.
+Follow this for every change, including small ones.
+1. `git switch drsom`, then `git merge --ff-only origin/main` after fetching.
+2. Make the change, test it and commit.
+3. `git push origin drsom` and `git push preview drsom:main` (first time: `git remote add preview https://github.com/dhisomu/iaemp-preview.git`).
+4. Open a pull request into `main`. The owner checks https://dhisomu.github.io/iaemp-preview/ and merges it with a merge commit.
+
+`main` is protected: never commit to it directly. `powertech` is the collaborator's branch. Vercel is not used.
 
 ## Preview locally
 `python -m http.server 8000` from the repo root, then open http://localhost:8000.
