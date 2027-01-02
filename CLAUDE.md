@@ -30,6 +30,7 @@ Public website of the Indian Association of Energy Management Professionals (fou
 | `style.css` | Shared theme (CSS variables in `:root`), breakpoints at 1200, 992, 768 and 480px |
 | `script.js` | Header scroll state, reveal-on-scroll, smooth anchors, mobile menu |
 | `validate.js` | Form checks (mobile, email, dates, payment reference) and the State, City and PIN fields, which `forms.js` appends to the address answer |
+| `search.js`, `search-index.json` | Site search in the header. **After changing page content, run `python tools/build_search.py` and commit the index** |
 | `forms.js` | Sends the four forms to Google Forms |
 | `assets/2026CentralCouncil/` | Council photos |
 | `assets/` | Source documents (invitations, guidelines, office bearer files) |
