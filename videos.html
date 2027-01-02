@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Library | IAEMP</title>
+    <meta name="description" content="Watch IAEMP technical sessions, panel discussions and Energy Ambassador programmes.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header id="header">
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="IAEMP Logo" width="800" height="100">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">Our History</a></li>
+                <li><a href="central-council.html">Central Council</a></li>
+                <li><a href="urja-watch.html">Publications</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Community <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="practice.html">BEE Exam Practice</a>
+                        <a href="events.html">Events and Press</a>
+                        <a href="videos.html">Video Library</a>
+                        <a href="save-energy.html">Save Energy</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="community.html">Ask and Discuss</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Membership <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="individual-membership.html">Individual</a>
+                        <a href="organization-membership.html">Organization</a>
+                        <a href="student-membership.html">Student</a>
+                    </div>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions" style="display: flex; gap: 1rem; align-items: center;">
+            <a href="index.html#membership" class="cta-btn join-btn" style="padding: 0.8rem 2rem; font-size: 0.9rem;">Join IAEMP Now</a>
+            <div class="mobile-nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="history-hero">
+        <div class="content-container">
+            <h1>Video <span class="text-gradient">Library</span></h1>
+            <p>42 recordings, about 70 hours of talks, workshops and discussions. Choose one and watch it here.</p>
+        </div>
+    </section>
+
+    <section class="history-section">
+        <div class="content-container">
+            <div class="video-tools" hidden>
+                <input type="search" id="video-search" placeholder="Search the recordings" aria-label="Search the recordings">
+                <div class="video-filters">
+                    <button type="button" data-group="" aria-pressed="true">All (42)</button>
+                    <button type="button" data-group="technical" aria-pressed="false">Technical sessions (7)</button>
+                    <button type="button" data-group="panel" aria-pressed="false">Panel discussions and policy (9)</button>
+                    <button type="button" data-group="ambassador" aria-pressed="false">Energy Ambassadors and schools (10)</button>
+                    <button type="button" data-group="analytics" aria-pressed="false">Energy Analytics series (12)</button>
+                    <button type="button" data-group="community" aria-pressed="false">Association meetings (4)</button>
+                </div>
+            </div>
+            <p class="history-note" id="video-empty" role="status" hidden>No recording matches your search.</p>
+
+            <div class="video-section" data-group="technical">
+                <h2>Technical sessions</h2>
+                <p class="history-note">Talks and workshops on energy efficiency, safety and engineering practice.</p>
+                <div class="video-grid">
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=MWJaxxTR0lY" data-video="MWJaxxTR0lY" target="_blank" rel="noopener" aria-label="Play Harmonics and Reactive Power: Improving Power Quality">
+                        <img src="https://i.ytimg.com/vi/MWJaxxTR0lY/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Harmonics and Reactive Power: Improving Power Quality</h3>
+                    <p class="video-meta">2 h 29 min · on YouTube since Apr 2023</p>
+                    <p class="video-note">How harmonics and reactive power affect power quality.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=qe65ywbUtNs" data-video="qe65ywbUtNs" target="_blank" rel="noopener" aria-label="Play Demonstration of Energy Efficiency Project (DEEP)">
+                        <img src="https://i.ytimg.com/vi/qe65ywbUtNs/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Demonstration of Energy Efficiency Project (DEEP)</h3>
+                    <p class="video-meta">1 h 53 min · on YouTube since Jul 2022</p>
+                    <p class="video-note">Webinar, 17 July 2022.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=MZhhJ9UcgWc" data-video="MZhhJ9UcgWc" target="_blank" rel="noopener" aria-label="Play Energy Accounting and Power Trading">
+                        <img src="https://i.ytimg.com/vi/MZhhJ9UcgWc/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Accounting and Power Trading</h3>
+                    <p class="video-meta">49 min · on YouTube since May 2022</p>
+                    <p class="video-note">Sixth Virtual Academy session: Shri J. Srinivasan on energy accounting, conservation and efficiency; Shri Bibhu Charan Swain on power trading and business opportunities.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=hoVWiUmY6tc" data-video="hoVWiUmY6tc" target="_blank" rel="noopener" aria-label="Play Green Secondary Refrigerants">
+                        <img src="https://i.ytimg.com/vi/hoVWiUmY6tc/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Green Secondary Refrigerants</h3>
+                    <p class="video-meta">1 h 00 min · on YouTube since Apr 2022</p>
+                    <p class="video-note">Virtual Academy technical session.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=OOBUcfb9zE0" data-video="OOBUcfb9zE0" target="_blank" rel="noopener" aria-label="Play Electrical Safety and Earthing">
+                        <img src="https://i.ytimg.com/vi/OOBUcfb9zE0/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Electrical Safety and Earthing</h3>
+                    <p class="video-meta">1 h 05 min · on YouTube since Mar 2022</p>
+                    <p class="video-note">Virtual Academy technical session.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=ZnFo6ttlNJI" data-video="ZnFo6ttlNJI" target="_blank" rel="noopener" aria-label="Play Interactive Workshop on Sustainable Energy">
+                        <img src="https://i.ytimg.com/vi/ZnFo6ttlNJI/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Interactive Workshop on Sustainable Energy</h3>
+                    <p class="video-meta">3 h 44 min · on YouTube since Mar 2022</p>
+                    <p class="video-note">Workshop organised by IAEMP.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=a-vnZOdmW2c" data-video="a-vnZOdmW2c" target="_blank" rel="noopener" aria-label="Play Fundamentals of Pumping Systems, with Case Studies">
+                        <img src="https://i.ytimg.com/vi/a-vnZOdmW2c/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Fundamentals of Pumping Systems, with Case Studies</h3>
+                    <p class="video-meta">1 h 23 min · on YouTube since Feb 2022</p>
+                    <p class="video-note">Virtual Academy session, 25 February 2022.</p>
+                </article>
+                </div>
+            </div>
+
+            <div class="video-section" data-group="panel">
+                <h2>Panel discussions and policy</h2>
+                <p class="history-note">Members and guests discuss energy policy, conservation and sustainability.</p>
+                <div class="video-grid">
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=Z78TR03WP1Q" data-video="Z78TR03WP1Q" target="_blank" rel="noopener" aria-label="Play Energy Conservation and Sustainability">
+                        <img src="https://i.ytimg.com/vi/Z78TR03WP1Q/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Conservation and Sustainability</h3>
+                    <p class="video-meta">1 h 22 min · on YouTube since Dec 2022</p>
+                    <p class="video-note">Panel discussion, 15 December 2022.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=DagOosdr4ts" data-video="DagOosdr4ts" target="_blank" rel="noopener" aria-label="Play Home Energy Management and Electrical Safety of Buildings">
+                        <img src="https://i.ytimg.com/vi/DagOosdr4ts/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Home Energy Management and Electrical Safety of Buildings</h3>
+                    <p class="video-meta">1 h 21 min · on YouTube since Sep 2022</p>
+                    <p class="video-note">Panel discussion on managing energy and resources at home, and electrical safety.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=DjVxQZSILNo" data-video="DjVxQZSILNo" target="_blank" rel="noopener" aria-label="Play Engineers&#x27; Role in Sustainability">
+                        <img src="https://i.ytimg.com/vi/DjVxQZSILNo/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Engineers&#x27; Role in Sustainability</h3>
+                    <p class="video-meta">1 h 27 min · on YouTube since Sep 2022</p>
+                    <p class="video-note">Panel discussion for Engineers&#x27; Day, 15 September 2022.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=8Vg20KW4FO0" data-video="8Vg20KW4FO0" target="_blank" rel="noopener" aria-label="Play World Environment Day Panel Discussion">
+                        <img src="https://i.ytimg.com/vi/8Vg20KW4FO0/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>World Environment Day Panel Discussion</h3>
+                    <p class="video-meta">1 h 50 min · on YouTube since Jun 2022</p>
+                    <p class="video-note">Organised by the IAEMP Virtual Academy.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=Qzh4f9IsREI" data-video="Qzh4f9IsREI" target="_blank" rel="noopener" aria-label="Play Energy Conservation and the Coal Crisis">
+                        <img src="https://i.ytimg.com/vi/Qzh4f9IsREI/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Conservation and the Coal Crisis</h3>
+                    <p class="video-meta">2 h 33 min · on YouTube since May 2022</p>
+                    <p class="video-note">Why conservation matters when coal supply is short.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=obMpEXIDgQ8" data-video="obMpEXIDgQ8" target="_blank" rel="noopener" aria-label="Play Technical Discussion: A Place for an Electrical Engineer">
+                        <img src="https://i.ytimg.com/vi/obMpEXIDgQ8/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Technical Discussion: A Place for an Electrical Engineer</h3>
+                    <p class="video-meta">44 min · on YouTube since Mar 2022</p>
+                    <p class="video-note">First technical discussion, on appointing an electrical engineer as a member.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=djSyBWzeflo" data-video="djSyBWzeflo" target="_blank" rel="noopener" aria-label="Play World Engineering Day for Sustainable Development">
+                        <img src="https://i.ytimg.com/vi/djSyBWzeflo/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>World Engineering Day for Sustainable Development</h3>
+                    <p class="video-meta">1 h 51 min · on YouTube since Mar 2022</p>
+                    <p class="video-note">Panel discussion followed by a technical session.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=cYk_SobzXUk" data-video="cYk_SobzXUk" target="_blank" rel="noopener" aria-label="Play 20 Years of the Energy Conservation Act, 2001">
+                        <img src="https://i.ytimg.com/vi/cYk_SobzXUk/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>20 Years of the Energy Conservation Act, 2001</h3>
+                    <p class="video-meta">1 h 33 min · on YouTube since Oct 2021</p>
+                    <p class="video-note">Panel discussion of 29 September 2021, organised by IAEMP and the Indian Association of Accredited Energy Auditors.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=gyZa7wHTqk0" data-video="gyZa7wHTqk0" target="_blank" rel="noopener" aria-label="Play Self-Reliant Bharat through Gandhiji and Shastriji">
+                        <img src="https://i.ytimg.com/vi/gyZa7wHTqk0/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Self-Reliant Bharat through Gandhiji and Shastriji</h3>
+                    <p class="video-meta">1 h 29 min · on YouTube since Oct 2021</p>
+                    <p class="video-note">2 October 2021, with Shri Sunil Sood and Shri Anil Kumar Choudhary.</p>
+                </article>
+                </div>
+            </div>
+
+            <div class="video-section" data-group="ambassador">
+                <h2>Energy Ambassadors and schools</h2>
+                <p class="history-note">Training students to carry energy conservation to their families and neighbours.</p>
+                <div class="video-grid">
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=vC-a5jOdK20" data-video="vC-a5jOdK20" target="_blank" rel="noopener" aria-label="Play Energy Conservation Video by PSBB Students">
+                        <img src="https://i.ytimg.com/vi/vC-a5jOdK20/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Conservation Video by PSBB Students</h3>
+                    <p class="video-meta">5 min · on YouTube since Jun 2020</p>
+                    <p class="video-note">A preview made by students of PSBB Millennium School.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=50uJo748s6U" data-video="50uJo748s6U" target="_blank" rel="noopener" aria-label="Play The Cognizance of Energy Conservation">
+                        <img src="https://i.ytimg.com/vi/50uJo748s6U/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>The Cognizance of Energy Conservation</h3>
+                    <p class="video-meta">3 h 05 min · on YouTube since Jun 2020</p>
+                    <p class="video-note">Awareness webinar by the Coimbatore Chapter and PSBB Millennium School.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=ApE_4_JYv4o" data-video="ApE_4_JYv4o" target="_blank" rel="noopener" aria-label="Play Energy Ambassadors, 2017">
+                        <img src="https://i.ytimg.com/vi/ApE_4_JYv4o/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Ambassadors, 2017</h3>
+                    <p class="video-meta">1 min · on YouTube since Oct 2020</p>
+                    <p class="video-note">A short look at the programme with Rotary Galaxy.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=BeL7lp7MbYA" data-video="BeL7lp7MbYA" target="_blank" rel="noopener" aria-label="Play Inauguration for Schools, 2020">
+                        <img src="https://i.ytimg.com/vi/BeL7lp7MbYA/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Inauguration for Schools, 2020</h3>
+                    <p class="video-meta">1 h 07 min · on YouTube since Oct 2020</p>
+                    <p class="video-note">Organised by the Coimbatore Chapter, Rotary Coimbatore Gaalaxy and PSBB Millennium School.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=ymXLf4p8_pI" data-video="ymXLf4p8_pI" target="_blank" rel="noopener" aria-label="Play Inauguration for Colleges, 2020">
+                        <img src="https://i.ytimg.com/vi/ymXLf4p8_pI/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Inauguration for Colleges, 2020</h3>
+                    <p class="video-meta">1 h 48 min · on YouTube since Oct 2020</p>
+                    <p class="video-note">Organised by the Coimbatore Chapter, Rotary Coimbatore Gaalaxy and VIT Chennai.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=DBAAOkF05m8" data-video="DBAAOkF05m8" target="_blank" rel="noopener" aria-label="Play Colleges Training Workshop, Day 1">
+                        <img src="https://i.ytimg.com/vi/DBAAOkF05m8/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Colleges Training Workshop, Day 1</h3>
+                    <p class="video-meta">6 h 07 min · on YouTube since Oct 2020</p>
+                    <p class="video-note">Full recording of the 2020 workshop for college students.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=HxUcLrTbQgU" data-video="HxUcLrTbQgU" target="_blank" rel="noopener" aria-label="Play Schools Training Workshop, Day 1">
+                        <img src="https://i.ytimg.com/vi/HxUcLrTbQgU/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Schools Training Workshop, Day 1</h3>
+                    <p class="video-meta">6 h 35 min · on YouTube since Oct 2020</p>
+                    <p class="video-note">Full recording of the 2020 workshop for school students.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=GYvElWwVPlA" data-video="GYvElWwVPlA" target="_blank" rel="noopener" aria-label="Play Valedictory Function, 2020">
+                        <img src="https://i.ytimg.com/vi/GYvElWwVPlA/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Valedictory Function, 2020</h3>
+                    <p class="video-meta">2 h 46 min · on YouTube since Jan 2021</p>
+                    <p class="video-note">Closing function of the Energy Ambassador Programme.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=mHb3TVwW8cw" data-video="mHb3TVwW8cw" target="_blank" rel="noopener" aria-label="Play Feedback from Students">
+                        <img src="https://i.ytimg.com/vi/mHb3TVwW8cw/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Feedback from Students</h3>
+                    <p class="video-meta">7 min · on YouTube since Apr 2021</p>
+                    <p class="video-note">Students speak about the 2020 programme.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=3r7840a7S_c" data-video="3r7840a7S_c" target="_blank" rel="noopener" aria-label="Play Schools Training, Day 2: Game Development">
+                        <img src="https://i.ytimg.com/vi/3r7840a7S_c/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Schools Training, Day 2: Game Development</h3>
+                    <p class="video-meta">52 min · on YouTube since Apr 2021</p>
+                    <p class="video-note">Energy Ambassador 2020 training programme.</p>
+                </article>
+                </div>
+            </div>
+
+            <div class="video-section" data-group="analytics">
+                <h2>Energy Analytics series</h2>
+                <p class="history-note">Weekly knowledge-sharing sessions of the Coimbatore Chapter, 2020.</p>
+                <div class="video-grid">
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=B0ipM7Wj2N0" data-video="B0ipM7Wj2N0" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 1">
+                        <img src="https://i.ytimg.com/vi/B0ipM7Wj2N0/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 1</h3>
+                    <p class="video-meta">1 h 10 min · on YouTube since Mar 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=qZD_nfEV1_4" data-video="qZD_nfEV1_4" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 2">
+                        <img src="https://i.ytimg.com/vi/qZD_nfEV1_4/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 2</h3>
+                    <p class="video-meta">1 h 24 min · on YouTube since Apr 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=--UJb8s0v0M" data-video="--UJb8s0v0M" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 3">
+                        <img src="https://i.ytimg.com/vi/--UJb8s0v0M/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 3</h3>
+                    <p class="video-meta">40 min · on YouTube since Apr 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=xiJFkDheUjY" data-video="xiJFkDheUjY" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 4">
+                        <img src="https://i.ytimg.com/vi/xiJFkDheUjY/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 4</h3>
+                    <p class="video-meta">47 min · on YouTube since Apr 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=1UJUOz8jySI" data-video="1UJUOz8jySI" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 5">
+                        <img src="https://i.ytimg.com/vi/1UJUOz8jySI/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 5</h3>
+                    <p class="video-meta">1 h 28 min · on YouTube since Apr 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=9gC379ql63s" data-video="9gC379ql63s" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 8">
+                        <img src="https://i.ytimg.com/vi/9gC379ql63s/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 8</h3>
+                    <p class="video-meta">1 h 16 min · on YouTube since May 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=kg1spCFtjzM" data-video="kg1spCFtjzM" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 9">
+                        <img src="https://i.ytimg.com/vi/kg1spCFtjzM/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 9</h3>
+                    <p class="video-meta">1 h 15 min · on YouTube since May 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=kZusSr4bPPw" data-video="kZusSr4bPPw" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 10">
+                        <img src="https://i.ytimg.com/vi/kZusSr4bPPw/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 10</h3>
+                    <p class="video-meta">1 h 14 min · on YouTube since May 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=HhyRbbGBqro" data-video="HhyRbbGBqro" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 11">
+                        <img src="https://i.ytimg.com/vi/HhyRbbGBqro/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 11</h3>
+                    <p class="video-meta">1 h 22 min · on YouTube since May 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=O3JD2R9zAOM" data-video="O3JD2R9zAOM" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 12">
+                        <img src="https://i.ytimg.com/vi/O3JD2R9zAOM/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 12</h3>
+                    <p class="video-meta">1 h 35 min · on YouTube since Jun 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=F6PJzwI2ogU" data-video="F6PJzwI2ogU" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 13">
+                        <img src="https://i.ytimg.com/vi/F6PJzwI2ogU/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 13</h3>
+                    <p class="video-meta">1 h 07 min · on YouTube since Jun 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=c5CG1x569H4" data-video="c5CG1x569H4" target="_blank" rel="noopener" aria-label="Play Energy Analytics, Session 14">
+                        <img src="https://i.ytimg.com/vi/c5CG1x569H4/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Energy Analytics, Session 14</h3>
+                    <p class="video-meta">59 min · on YouTube since Jun 2020</p>
+                    <p class="video-note">Knowledge-sharing session with student members.</p>
+                </article>
+                </div>
+            </div>
+
+            <div class="video-section" data-group="community">
+                <h2>Association meetings</h2>
+                <p class="history-note">Launches, membership drives and chapter meetings.</p>
+                <div class="video-grid">
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=CXdfIoMql3E" data-video="CXdfIoMql3E" target="_blank" rel="noopener" aria-label="Play Launch of Mission Sustainable India">
+                        <img src="https://i.ytimg.com/vi/CXdfIoMql3E/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Launch of Mission Sustainable India</h3>
+                    <p class="video-meta">2 h 35 min · on YouTube since Aug 2022</p>
+                    <p class="video-note">Online launch, 14 August 2022.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=HpFUhyNw9K8" data-video="HpFUhyNw9K8" target="_blank" rel="noopener" aria-label="Play P2P and B2B Meeting for Energy Efficiency">
+                        <img src="https://i.ytimg.com/vi/HpFUhyNw9K8/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>P2P and B2B Meeting for Energy Efficiency</h3>
+                    <p class="video-meta">1 h 50 min · on YouTube since Aug 2022</p>
+                    <p class="video-note">Online networking meeting, 31 July 2022.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=vLhXTFNyouQ" data-video="vLhXTFNyouQ" target="_blank" rel="noopener" aria-label="Play Revival of the Andhra Pradesh and Telangana Chapter">
+                        <img src="https://i.ytimg.com/vi/vLhXTFNyouQ/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Revival of the Andhra Pradesh and Telangana Chapter</h3>
+                    <p class="video-meta">58 min · on YouTube since Mar 2022</p>
+                    <p class="video-note">Chapter meeting.</p>
+                </article>
+                <article class="video-card">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=4gS0ICLuQg8" data-video="4gS0ICLuQg8" target="_blank" rel="noopener" aria-label="Play Membership Drive">
+                        <img src="https://i.ytimg.com/vi/4gS0ICLuQg8/hqdefault.jpg" alt="" loading="lazy">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <h3>Membership Drive</h3>
+                    <p class="video-meta">1 h 04 min · on YouTube since Nov 2021</p>
+                    <p class="video-note">9 November 2021, with about 40 prospective members and energy professionals.</p>
+                </article>
+                </div>
+            </div>
+            <p class="history-note video-source">New recordings appear first on our YouTube channels, <a href="https://www.youtube.com/@iaemp651" target="_blank" rel="noopener">@iaemp651</a> and <a href="https://www.youtube.com/@iaemp256" target="_blank" rel="noopener">@iaemp256</a>. Views in the recordings are those of the speakers.</p>
+        </div>
+    </section>
+
+    <footer id="join">
+        <div class="footer-container" style="max-width: 1400px; margin: 0 auto; padding: 0 8%;">
+            <div style="margin-bottom: 60px;">
+                <img src="logo.png" alt="IAEMP" style="height: 60px; margin-bottom: 40px;">
+                <div class="footer-grid">
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Administrative Office</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.8;">
+                            IAEMP, K-8-82, Kalinga Nagar,<br>
+                            Ghatikia, Bhubaneswar-751029<br>
+                            Odisha, India<br>
+                            <i class="fas fa-phone" style="margin-right: 8px; margin-top: 10px;"></i> 07739802112<br>
+                            <i class="fas fa-envelope" style="margin-right: 8px;"></i> iaempodisha@gmail.com
+                        </p>
+                    </div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Registered Office</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.8;">
+                            7, Tirumala Commercial Complex,<br>
+                            Paradise Circle, Secunderabad,<br>
+                            Telangana – 500 003<br>
+                            <i class="fas fa-phone" style="margin-right: 8px; margin-top: 10px;"></i> 040 27810214
+                        </p>
+                    </div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 2rem; font-size: 1.1rem; letter-spacing: 1px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 10px; display: block;">Connect</h4>
+                        <div style="display: flex; gap: 1.5rem; margin-bottom: 30px; padding-top: 10px;">
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <a href="contact.html" class="cta-btn" style="padding: 0.6rem 1.5rem; font-size: 0.85rem;">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <p style="max-width: 900px; margin: 0 auto 20px; text-align: center; color: var(--text-muted); font-size: 0.75rem; line-height: 1.7;">Content on this website is for general information and education only and is not professional advice. No warranty is given as to its accuracy. To the extent permitted by law, IAEMP and the developer and publisher of this website accept no liability for errors, omissions or any loss arising from its use. <a href="disclaimer.html" style="color: var(--primary-light); text-decoration: underline;">Read the full disclaimer</a>.</p>
+            <p style="text-align: center; color: var(--text-muted); font-size: 0.8rem; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.05);">
+                &copy; 2026 IAEMP India. Professional Body of Energy Managers & Auditors.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        (() => {
+            const tools = document.querySelector('.video-tools');
+            const search = document.getElementById('video-search');
+            const buttons = tools.querySelectorAll('button');
+            let group = '';
+            const apply = () => {
+                const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+                let shown = 0;
+                document.querySelectorAll('.video-section').forEach(section => {
+                    let here = 0;
+                    section.querySelectorAll('.video-card').forEach(card => {
+                        const text = (card.textContent + ' ' + section.querySelector('h2').textContent).toLowerCase();
+                        const match = (!group || section.dataset.group === group) && words.every(w => text.includes(w));
+                        card.hidden = !match;
+                        if (match) here++;
+                    });
+                    section.hidden = !here;
+                    shown += here;
+                });
+                document.getElementById('video-empty').hidden = shown > 0;
+            };
+            buttons.forEach(button => button.addEventListener('click', () => {
+                group = button.dataset.group;
+                buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+                apply();
+            }));
+            search.addEventListener('input', apply);
+            tools.hidden = false;
+        })();
+    </script>
+</body>
+
+</html>
