@@ -130,7 +130,7 @@
     // Arriving from a result: scroll to the video, newsletter issue or member and outline it
     const find = new URLSearchParams(location.search).get('find');
     if (find) {
-        window.addEventListener('load', () => {
+        const reveal = () => {
             const quoted = CSS.escape(find);
             const member = Array.from(document.querySelectorAll('.president-info'))
                 .find(card => card.querySelector('h2')?.textContent.trim() === find);
@@ -140,6 +140,9 @@
             if (!target) return;
             target.classList.add('search-found');
             target.scrollIntoView({ block: 'center' });
-        });
+        };
+        // At once, then again when pictures have loaded and may have moved the target
+        reveal();
+        window.addEventListener('load', reveal);
     }
 })();
