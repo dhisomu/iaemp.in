@@ -58,6 +58,10 @@
             const value = el.tagName === 'SELECT' ? el.options[el.selectedIndex].text : el.value.trim();
             data[el.name] = data[el.name] ? data[el.name] + ', ' + value : value;
         });
+        ['homeAddress', 'officeAddress', 'businessAddress'].forEach(key => {
+            if (!data[key + 'State']) return;
+            data[key] += '\n' + data[key + 'City'] + ', ' + data[key + 'State'] + ' - ' + data[key + 'Pin'];
+        });
         data.education = records(form, '#education-fields');
         data.employment = records(form, '#employment-fields');
         // The bank field is hidden for UPI; don't send what was typed before switching.

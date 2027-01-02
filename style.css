@@ -1174,3 +1174,14 @@ footer {
     display: none;
   }
 }
+
+/* Form validation (validate.js) */
+.address-parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 0.75rem; margin-top: 0.75rem; }
+.address-parts .input-group { min-width: 0; }
+.address-parts select, .address-parts input { width: 100%; min-width: 0; }
+.input-group select option { background: #1e293b; color: #fff; }
+.field-error, .field-hint { display: block; font-size: 0.8rem; line-height: 1.4; margin-top: 0.35rem; }
+.field-error { color: #f87171; }
+.field-hint { color: #fbbf24; }
+.field-error:empty, .field-hint:empty { display: none; }
+.contact-form [aria-invalid="true"] { border-color: #f87171; }
