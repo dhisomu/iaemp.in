@@ -1230,3 +1230,13 @@ footer {
 .search-results mark { background: transparent; color: #fbbf24; }
 .search-found { outline: 2px solid var(--primary); outline-offset: 6px; border-radius: 16px; scroll-margin-top: 100px; }
 @media (max-width: 480px) { .search-open { width: 34px; height: 34px; } }
+
+/* Blog articles with pictures and video */
+.post-figure { margin: 1.75rem 0; }
+.post-figure img { width: 100%; height: auto; border-radius: 12px; background: #fff; }
+.post-figure.narrow { max-width: 360px; }
+.post-figure figcaption { font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; }
+.post-video { margin: 1.75rem 0; }
+.post-note, .post-warning { margin: 1.75rem 0; padding: 1.25rem 1.5rem; border-radius: 16px; border: 1px solid var(--glass); background: rgba(16,185,129,0.08); }
+.post-warning { border-color: #f59e0b; background: rgba(245,158,11,0.1); }
+.post-note h2, .post-warning h2 { font-size: 1.15rem; margin-bottom: 0.6rem; text-align: left; }
