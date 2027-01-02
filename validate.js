@@ -17,6 +17,7 @@
     const OUTSIDE = 'Outside India';
 
     const pad = n => String(n).padStart(2, '0');
+    const MIN_AGE = 18;
     const isoDate = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
     const yearsAgo = years => {
         const d = new Date();
@@ -26,7 +27,7 @@
 
     const addressFields = (textarea, kind) => {
         const name = textarea.name;
-        textarea.placeholder = kind === 'college' ? 'School or college name, street and area'
+        textarea.placeholder = kind === 'college' ? 'College name, street and area'
             : 'Door / flat number, street and area';
         textarea.rows = 3;
         const options = Object.keys(STATES).concat(OUTSIDE)
@@ -82,7 +83,7 @@
         }
         if (el.type === 'date') {
             if (name === 'dob') {
-                if (value > el.max) return 'The date of birth cannot be in the future.';
+                if (value > el.max) return 'Applicants must be at least ' + MIN_AGE + ' years old.';
                 if (value < el.min) return 'Check the year of birth.';
             } else if (value > el.max) {
                 return 'The payment date cannot be in the future.';
@@ -138,7 +139,7 @@
         const today = isoDate(new Date());
         const { dob, paymentDate, mobile, website } = form.elements;
         if (dob) {
-            dob.max = today;
+            dob.max = yearsAgo(MIN_AGE);
             dob.min = yearsAgo(100);
         }
         if (paymentDate) {

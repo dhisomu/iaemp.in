@@ -41,6 +41,10 @@ Public website of the Indian Association of Energy Management Professionals (fou
 - Google does not let the page read the reply, so after changing a form, send a test entry and check the response sheet.
 - Add-record and payment-mode scripts are inline at the bottom of each membership page.
 
+## Workflow
+- `main` is protected: change it only through a pull request, merged by the owner. Work on `drsom` (see `README.md`).
+- The `preview` remote (`dhisomu/iaemp-preview`) publishes `drsom` at https://dhisomu.github.io/iaemp-preview/.
+
 ## Preview locally
 `python -m http.server 8000` from the repo root, then open http://localhost:8000.
 
